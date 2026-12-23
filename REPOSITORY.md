@@ -8,6 +8,6 @@ GitHub：<https://github.com/ChanticosFire/codol-airedux-319>。`main` 是唯一
 
 本项目允许公开专为本地测试签发证书而使用的密钥；仓库已跟踪的 `runs/20261020-live-derived01/tls/auth.key` 属历史测试证书。该许可不适用于 Git/SSH 或个人账号凭据。使用者应自建新的本地测试信任链，不把历史测试私钥当作安全部署凭据。
 
-源码许可见[GPL-3.0 LICENSE](LICENSE)。商业客户端和第三方资料保持原来源与权利；仓库中的文件或哈希索引不授予原游戏内容的新许可。工作过程仍须复用本机唯一 `r107flow/runtime`，不复制大型运行时；外部协作者自行准备有权使用的同 Build 客户端资源。
+自 2026-12-23 起，本仓库内 ChanticosFire 享有版权的全部原创源码、自建服务端、工具和原创研究文档采用 [MITNC-1.0 LICENSE](LICENSE)。既有 GPL-3.0 版本的原授权继续有效（新许可不追溯撤回既已授出的权利）。商业客户端和第三方资料保持原来源与权利；仓库中的文件或哈希索引不授予原游戏内容的新许可。工作过程仍须复用本机唯一 `r107flow/runtime`，不复制大型运行时；外部协作者自行准备有权使用的同 Build 客户端资源。
 
 当前目标和五项验收见[长程目标](docs/1649370-DEEPSEEK-LONGTERM-GOAL.md)，最新进度看[当前交接](1649370-HANDOFF-CURRENT.md)和[状态记录](1649370-STATUS.md)顶部。每轮提交区分服务端发送、客户端读取、可见画面与未验证的完整对局；失败实验也保留。[公开检查记录](docs/PUBLIC-SNAPSHOT-PROVENANCE.md)列出本次历史扫描与边界。

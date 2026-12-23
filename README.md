@@ -38,3 +38,9 @@
    ```
 
 游戏服务器的组件说明见 [server1649370/README.md](server1649370/README.md)。历史上的 [1604220 版本切换记录](VERSION-SWITCH.md)和相关交接文档仅用于追溯当时的实验决定。
+
+## 许可证
+
+自 2026-12-23 起，本仓库中 ChanticosFire 享有版权的全部原创源码、自建服务端、研究工具和原创文档采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)。SPDX 标识：`LicenseRef-MITNC-1.0`。
+
+此前按 GPL-3.0 发布的版本继续遵循原授权。商业客户端、社区来源二进制、引用内容及其他第三方材料保留原权利与许可，详见[仓库边界](REPOSITORY.md)。MITNC 为源代码可用许可（source-available）。协议文本来源：[the-shop/mitnc](https://github.com/the-shop/mitnc)。
